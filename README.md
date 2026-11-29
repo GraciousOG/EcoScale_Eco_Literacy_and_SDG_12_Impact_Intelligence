@@ -11,10 +11,10 @@ Rapid industrial and economic growth in developing economies often outpaces publ
 * **Actionable SDG 12 Simulation:** Combining community eco-literacy campaigns, school sustainability curricula, and Extended Producer Responsibility (EPR) policies can divert hundreds of thousands of tonnes of mismanaged plastic annually and reduce drainage-blocked urban flooding.
 
 ## 📂 Repository Structure
-* `app.py` — Interactive Streamlit dashboard featuring global choropleth maps, quadrant comparisons, empirical scatter plots, and an SDG 12 intervention simulator.
-* `sdg 12 equal literacy new.csv` — Cleaned, imputed, and merged master dataset combining official hackathon education indicators with global CO2, air quality, plastic waste, and flood disaster records (2010–present).
-* `hackathon_analysis.ipynb` — Full Python pipeline covering data cleaning, country-level interpolation, deduplication, statistical hypothesis testing, and OLS regression.
-* `requirements.txt` — Python dependencies for Streamlit Community Cloud deployment.
+* `app.py` - Interactive Streamlit dashboard featuring global choropleth maps, quadrant comparisons, empirical scatter plots, and an SDG 12 intervention simulator.
+* `sdg 12 equal literacy new.csv` - Cleaned, imputed, and merged master dataset combining official hackathon education indicators with global CO2, air quality, plastic waste, and flood disaster records (2010-present).
+* `hackathon_analysis.ipynb` - Full Python pipeline covering data cleaning, country-level interpolation, deduplication, statistical hypothesis testing, and OLS regression.
+* `requirements.txt` - Python dependencies for Streamlit Community Cloud deployment.
 
 ## 🚀 How to Run Locally
 ```bash

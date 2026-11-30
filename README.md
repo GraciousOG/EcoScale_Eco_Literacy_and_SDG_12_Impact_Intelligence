@@ -2,7 +2,18 @@
 
 **10Alytics Global Hackathon 2026 | SDG 12: Responsible Consumption & Production**
 
-## 📌 Overview
+🌐 **[Launch Live EcoScale App](https://streamlit.app)** | 🎥 **[Watch 75-Sec Demo Video](https://youtu.be/SWlBKcDI9iM)** | 📄 **[Read Full Technical Report](./10Alytics Hackathon - Team 237 EcoScale Project Report)**
+
+---
+
+## 👥 Team 237
+* **Iliyas Muhammad** - *Team Lead & Web Developer*
+* **Emmanuel Nneji** - *Software Developer*
+* **Grace Eneh Ogwuche** - *Data Analyst*
+
+---
+
+## 📌 Project Overview
 Rapid industrial and economic growth in developing economies often outpaces public environmental awareness and waste-handling infrastructure. **EcoScale** is an interactive data intelligence and policy simulation web app that proves how educational quality and public eco-literacy serve as the essential guardrail for sustainable production.
 
 ## 🔍 Key Analytical Findings
@@ -15,6 +26,9 @@ Rapid industrial and economic growth in developing economies often outpaces publ
 * `sdg 12 equal literacy new.csv` - Cleaned, imputed, and merged master dataset combining official hackathon education indicators with global CO2, air quality, plastic waste, and flood disaster records (2010-present).
 * `hackathon_analysis.ipynb` - Full Python pipeline covering data cleaning, country-level interpolation, deduplication, statistical hypothesis testing, and OLS regression.
 * `requirements.txt` - Python dependencies for Streamlit Community Cloud deployment.
+* `10Alytics Hackathon - Team 237 EcoScale Project Report.pdf` — Full written hackathon report detailing methodology, complete-case data defense, statistical validation, Nigeria benchmark, and architecture.
+* `requirements.txt` — Python dependencies for Streamlit Community Cloud deployment.
+* `*.ipynb` — End-to-end Jupyter Notebook covering data validation, primary-key deduplication, country-level interpolation, hypothesis testing, and OLS regression.
 
 ## 🚀 How to Run Locally
 ```bash

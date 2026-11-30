@@ -2,7 +2,7 @@
 
 **10Alytics Global Hackathon 2026 | SDG 12: Responsible Consumption & Production**
 
-🌐 **[Launch Live EcoScale App](https://streamlit.app)** | 🎥 **[Watch 4-min Demo Video](https://youtu.be/SWlBKcDI9iM)** | 📄 **[Read Full Technical Report](./10Alytics Hackathon - Team 237 EcoScale Project Report.pdf)**
+🌐 **[Launch Live EcoScale App](https://streamlit.app)** | 🎥 **[Watch 4-min Demo Video](https://youtu.be/SWlBKcDI9iM)** | 📄 **[Read Full Technical Report](./10Alytics_Hackathon_Team237_EcoScale_Project_Report)**
 
 ---
 

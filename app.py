@@ -144,12 +144,15 @@ with tab1:
     st.plotly_chart(fig_map, use_container_width=True)
 
     st.subheader("Expanding Production vs. Environmental Responsibility Across the 4 Quadrants")
-    quad_df = sdg_12_eco_literacy_df.groupby("Theme_Quadrant", as_index=False).agg({
-        "plastic_inadequately_managed_pct_2010": "mean",
-        "pm25_ug_m3": "mean",
-        "flood_affected_per_100k": "mean",
-        COL_LAYS: "mean"
-    }).round(2)
+    if filtered_sdg_12_eco_literacy_df.empty:
+        st.warning("Please select at least one Eco-Responsibility Quadrant in the sidebar.")
+    else:
+        quad_df = filtered_sdg_12_eco_literacy_df.groupby("Theme_Quadrant", as_index=False).agg({
+            "plastic_inadequately_managed_pct_2010": "mean",
+            "pm25_ug_m3": "mean",
+            "flood_affected_per_100k": "mean",
+            COL_LAYS: "mean"
+        }).round(2)
 
     col_a, col_b = st.columns(2)
     with col_a:
